@@ -4,12 +4,15 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React Native](https://img.shields.io/badge/React%20Native-20232A?logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 
 
 ### 𖤐 About me
 
-- Computer Science student with a background in Medicine  
+- Computer Science student with a background in Medicine
+- Currently a mobile developer intern at a fintech, working with Flutter
 - Interested in technology, medicine, and creative projects
 - Artist at heart, always exploring new ways to create and express ideas
 - I like to find connections between different areas and turn ideas into something tangible
