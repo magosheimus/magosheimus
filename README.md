@@ -1,11 +1,5 @@
 ## ⋆˚꩜｡ Hi there, I'm Sheima ^^
 
-<p align="center">
-  <a href="https://github.com/magosheimus/business-card">
-    <img src="./business-card.png" width="478" alt="Sheima H. Ali, Interplanetary Explorer. From Nowhere, Jupiter">
-  </a>
-</p>
-
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -13,6 +7,13 @@
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+
+
+<p align="center">
+  <a href="https://github.com/magosheimus/business-card">
+    <img src="./business-card.png" width="478" alt="Sheima H. Ali, Interplanetary Explorer. From Nowhere, Jupiter">
+  </a>
+</p>
 
 
 ### 𖤐 About me
